@@ -1,0 +1,14 @@
+Welcome to the Fungus-Slot-based-Narrative-System wiki!
+
+[[How it Works|Here's how the system works.]]
+
+== Class API Documentation ==
+[[NarrativeLog_ClassAPI|NarrativeLog]]
+
+[[NarrativeLogUI_ClassAPI|NarrativeLogUI]]
+
+[[Entry_ClassAPI|NarrativeLogEntry]]
+
+[[NarrativeLogEntryDisplay_ClassAPI|NarrativeLogEntryDisplay]]
+
+[[Signals_ClassAPI|Signals for Responding to Events]]
