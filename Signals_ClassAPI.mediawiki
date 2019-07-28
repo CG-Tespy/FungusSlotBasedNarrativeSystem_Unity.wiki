@@ -1,0 +1,10 @@
+A static class containing signals to make it easier to respond to actions taking place within the system.
+
+'''Namespace:''' Fungus.NarrativeLogSystem
+
+== Public Static Fields ==
+'''UnityAction<nowiki><Entry></nowiki> NarrativeAdded'''
+* By default, the NarrativeLog invokes this when it registers a new Entry. Listeners get to see exactly what Entry was added.
+
+'''UnityAction NarrativeCleared'''
+* By default, the NarrativeLog invokes this when it gets rid of all the Entries it was holding.
