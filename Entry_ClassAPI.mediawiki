@@ -1,0 +1,22 @@
+An entry containing narrative data (story and name text by default), usually kept track of in the NarrativeLog.
+
+'''Namespace:''' Fungus.NarrativeLogSystem
+
+== Constructors ==
+
+'''Entry()'''
+* Default. Creates an entry with null StoryText and NameText.
+
+'''Entry(string storyText, string nameText)'''
+* Creates a new entry with the passed story and name text.
+
+== Public Properties ==
+'''virtual string StoryText'''
+* Readable: yes
+* Writable: yes
+* Is usually set as the StoryText in the active Say Dialog.
+
+'''virtual string NameText'''
+* Readable: yes
+* Writable: yes
+* Is usually set as the NameText in the active Say Dialog.
